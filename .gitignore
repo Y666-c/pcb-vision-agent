@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environments & secrets
+.env
+.venv/
+venv/
+*.pem
+kaggle.json
+
+# Large data & model artifacts (keep configs & split manifests in Git)
+data/raw/
+data/yolo/
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/**/*.bmp
+data/**/*.tif
+data/**/*.tiff
+data/**/*.zip
+data/**/*.tar.gz
+eval/sample_crops/
+knowledge_base/local_licensed/
+weights/*.pt
+weights/*.onnx
+weights/*.engine
+runs/
+.cache/
+
+# Chroma / FAISS local vector DB artifacts (Week 2+)
+*.sqlite3
+chroma_db/
+faiss_index/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

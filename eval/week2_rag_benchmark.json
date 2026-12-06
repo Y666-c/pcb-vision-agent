@@ -1,0 +1,117 @@
+{
+  "generated_at_utc": "2026-12-06T17:29:08.736720+00:00",
+  "num_chunks": 15,
+  "num_eval_cases": 30,
+  "embedding_model": "BAAI/bge-small-zh-v1.5",
+  "results": [
+    {
+      "retriever": "keyword_filtered",
+      "num_answerable": 22,
+      "num_abstain": 8,
+      "hit_rate_at_1": 0.9545,
+      "hit_rate_at_3": 0.9545,
+      "mrr": 0.9545,
+      "false_abstention_rate": 0.0455,
+      "abstention_accuracy": 0.875,
+      "abstention_fraction": "7/8",
+      "hit1_fraction": "21/22",
+      "hit3_fraction": "21/22",
+      "mean_latency_ms": 0.11,
+      "failures": [
+        {
+          "case_id": "Q06",
+          "type": "false_abstention",
+          "reason": "low_bm25_score: top1=2.54 < 4.0"
+        },
+        {
+          "case_id": "N07",
+          "type": "missed_abstention",
+          "returned": [
+            "GUIDE-MOUSE-001",
+            "GUIDE-GEN-002",
+            "GUIDE-HOLE-002"
+          ],
+          "top1_score": 10.6855
+        }
+      ]
+    },
+    {
+      "retriever": "dense_vector",
+      "num_answerable": 22,
+      "num_abstain": 8,
+      "hit_rate_at_1": 0.9091,
+      "hit_rate_at_3": 0.9091,
+      "mrr": 0.9091,
+      "false_abstention_rate": 0.0909,
+      "abstention_accuracy": 0.625,
+      "abstention_fraction": "5/8",
+      "hit1_fraction": "20/22",
+      "hit3_fraction": "20/22",
+      "mean_latency_ms": 7.18,
+      "failures": [
+        {
+          "case_id": "Q03",
+          "type": "false_abstention",
+          "reason": "low_vector_cosine: top1=0.5437 < 0.56"
+        },
+        {
+          "case_id": "Q06",
+          "type": "false_abstention",
+          "reason": "low_vector_cosine: top1=0.4949 < 0.56"
+        },
+        {
+          "case_id": "N01",
+          "type": "missed_abstention",
+          "returned": [
+            "GUIDE-GEN-003",
+            "GUIDE-SHORT-001",
+            "GUIDE-OPEN-001"
+          ],
+          "top1_score": 0.6439
+        },
+        {
+          "case_id": "N04",
+          "type": "missed_abstention",
+          "returned": [
+            "GUIDE-GEN-003",
+            "GUIDE-GEN-002",
+            "GUIDE-OPEN-002"
+          ],
+          "top1_score": 0.6697
+        },
+        {
+          "case_id": "N08",
+          "type": "missed_abstention",
+          "returned": [
+            "GUIDE-GEN-003",
+            "GUIDE-GEN-002",
+            "GUIDE-HOLE-001"
+          ],
+          "top1_score": 0.6559
+        }
+      ]
+    },
+    {
+      "retriever": "hybrid_filtered",
+      "num_answerable": 22,
+      "num_abstain": 8,
+      "hit_rate_at_1": 0.9545,
+      "hit_rate_at_3": 0.9545,
+      "mrr": 0.9545,
+      "false_abstention_rate": 0.0455,
+      "abstention_accuracy": 1.0,
+      "abstention_fraction": "8/8",
+      "hit1_fraction": "21/22",
+      "hit3_fraction": "21/22",
+      "mean_latency_ms": 5.25,
+      "failures": [
+        {
+          "case_id": "Q06",
+          "type": "false_abstention",
+          "reason": "low_hybrid_semantic_support: top1_vec=0.4949 < 0.5"
+        }
+      ]
+    }
+  ],
+  "markdown_table": "| Retriever | Hit@1 | Hit@3 | MRR | 无证据正确转人工率 | 可答误拒率 | Mean Latency (ms) |\n| :--- | ---: | ---: | ---: | ---: | ---: | ---: |\n| `keyword_filtered` | 95.5% (21/22) | 95.5% (21/22) | 0.9545 | 87.5% (7/8) | 4.5% | 0.11 |\n| `dense_vector` | 90.9% (20/22) | 90.9% (20/22) | 0.9091 | 62.5% (5/8) | 9.1% | 7.18 |\n| `hybrid_filtered` | 95.5% (21/22) | 95.5% (21/22) | 0.9545 | 100.0% (8/8) | 4.5% | 5.25 |"
+}

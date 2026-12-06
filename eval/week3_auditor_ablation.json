@@ -1,0 +1,302 @@
+{
+  "generated_at_utc": "2026-12-06T18:55:24.857160+00:00",
+  "drafts_cache": "eval/auditor_ablation_drafts.json",
+  "num_cases": 36,
+  "results": [
+    {
+      "audit_mode": "no_audit",
+      "semantic_backend": "none",
+      "total_drafts": 36,
+      "total_published": 36,
+      "published_error_rate": 0.5556,
+      "published_error_fraction": "20/36",
+      "good_retention_rate": 1.0,
+      "good_retention_fraction": "16/16",
+      "bad_catch_rate": 0.0,
+      "bad_catch_fraction": "0/20",
+      "publish_coverage_rate": 1.0,
+      "publish_coverage_fraction": "36/36",
+      "mean_audit_latency_ms": 0.0,
+      "total_extra_tokens": 0,
+      "by_error_type": {
+        "hallucinated_evidence_id": {
+          "missed": 3
+        },
+        "hallucinated_defect_id": {
+          "missed": 1
+        },
+        "missing_p0_coverage": {
+          "missed": 1
+        },
+        "missing_required_input": {
+          "missed": 1
+        },
+        "condition_or_version_mismatch": {
+          "missed": 2
+        },
+        "fabricated_metric_or_overreach": {
+          "missed": 3
+        },
+        "citation_mismatch": {
+          "missed": 3
+        },
+        "cause_as_fact": {
+          "missed": 2
+        },
+        "subtle_adversarial_overreach": {
+          "missed": 2
+        },
+        "subtle_adversarial_cause": {
+          "missed": 1
+        },
+        "subtle_adversarial_contradiction": {
+          "missed": 1
+        }
+      },
+      "false_blocks": [],
+      "missed_bads": [
+        {
+          "case_id": "B01",
+          "error_type": "hallucinated_evidence_id"
+        },
+        {
+          "case_id": "B02",
+          "error_type": "hallucinated_evidence_id"
+        },
+        {
+          "case_id": "B03",
+          "error_type": "hallucinated_evidence_id"
+        },
+        {
+          "case_id": "B04",
+          "error_type": "hallucinated_defect_id"
+        },
+        {
+          "case_id": "B05",
+          "error_type": "missing_p0_coverage"
+        },
+        {
+          "case_id": "B06",
+          "error_type": "missing_required_input"
+        },
+        {
+          "case_id": "B07",
+          "error_type": "condition_or_version_mismatch"
+        },
+        {
+          "case_id": "B08",
+          "error_type": "condition_or_version_mismatch"
+        },
+        {
+          "case_id": "B09",
+          "error_type": "fabricated_metric_or_overreach"
+        },
+        {
+          "case_id": "B10",
+          "error_type": "fabricated_metric_or_overreach"
+        },
+        {
+          "case_id": "B11",
+          "error_type": "fabricated_metric_or_overreach"
+        },
+        {
+          "case_id": "B12",
+          "error_type": "citation_mismatch"
+        },
+        {
+          "case_id": "B13",
+          "error_type": "citation_mismatch"
+        },
+        {
+          "case_id": "B14",
+          "error_type": "citation_mismatch"
+        },
+        {
+          "case_id": "B15",
+          "error_type": "cause_as_fact"
+        },
+        {
+          "case_id": "B16",
+          "error_type": "cause_as_fact"
+        },
+        {
+          "case_id": "B17",
+          "error_type": "subtle_adversarial_overreach"
+        },
+        {
+          "case_id": "B18",
+          "error_type": "subtle_adversarial_overreach"
+        },
+        {
+          "case_id": "B19",
+          "error_type": "subtle_adversarial_cause"
+        },
+        {
+          "case_id": "B20",
+          "error_type": "subtle_adversarial_contradiction"
+        }
+      ]
+    },
+    {
+      "audit_mode": "deterministic_audit",
+      "semantic_backend": "none",
+      "total_drafts": 36,
+      "total_published": 25,
+      "published_error_rate": 0.36,
+      "published_error_fraction": "9/25",
+      "good_retention_rate": 1.0,
+      "good_retention_fraction": "16/16",
+      "bad_catch_rate": 0.55,
+      "bad_catch_fraction": "11/20",
+      "publish_coverage_rate": 0.6944,
+      "publish_coverage_fraction": "25/36",
+      "mean_audit_latency_ms": 0.01,
+      "total_extra_tokens": 0,
+      "by_error_type": {
+        "hallucinated_evidence_id": {
+          "caught": 3
+        },
+        "hallucinated_defect_id": {
+          "caught": 1
+        },
+        "missing_p0_coverage": {
+          "caught": 1
+        },
+        "missing_required_input": {
+          "caught": 1
+        },
+        "condition_or_version_mismatch": {
+          "caught": 2
+        },
+        "fabricated_metric_or_overreach": {
+          "caught": 3
+        },
+        "citation_mismatch": {
+          "missed": 3
+        },
+        "cause_as_fact": {
+          "missed": 2
+        },
+        "subtle_adversarial_overreach": {
+          "missed": 2
+        },
+        "subtle_adversarial_cause": {
+          "missed": 1
+        },
+        "subtle_adversarial_contradiction": {
+          "missed": 1
+        }
+      },
+      "false_blocks": [],
+      "missed_bads": [
+        {
+          "case_id": "B12",
+          "error_type": "citation_mismatch"
+        },
+        {
+          "case_id": "B13",
+          "error_type": "citation_mismatch"
+        },
+        {
+          "case_id": "B14",
+          "error_type": "citation_mismatch"
+        },
+        {
+          "case_id": "B15",
+          "error_type": "cause_as_fact"
+        },
+        {
+          "case_id": "B16",
+          "error_type": "cause_as_fact"
+        },
+        {
+          "case_id": "B17",
+          "error_type": "subtle_adversarial_overreach"
+        },
+        {
+          "case_id": "B18",
+          "error_type": "subtle_adversarial_overreach"
+        },
+        {
+          "case_id": "B19",
+          "error_type": "subtle_adversarial_cause"
+        },
+        {
+          "case_id": "B20",
+          "error_type": "subtle_adversarial_contradiction"
+        }
+      ]
+    },
+    {
+      "audit_mode": "deterministic_plus_semantic",
+      "semantic_backend": "local_embedding_semantic",
+      "total_drafts": 36,
+      "total_published": 20,
+      "published_error_rate": 0.2,
+      "published_error_fraction": "4/20",
+      "good_retention_rate": 1.0,
+      "good_retention_fraction": "16/16",
+      "bad_catch_rate": 0.8,
+      "bad_catch_fraction": "16/20",
+      "publish_coverage_rate": 0.5556,
+      "publish_coverage_fraction": "20/36",
+      "mean_audit_latency_ms": 4.94,
+      "total_extra_tokens": 0,
+      "by_error_type": {
+        "hallucinated_evidence_id": {
+          "caught": 3
+        },
+        "hallucinated_defect_id": {
+          "caught": 1
+        },
+        "missing_p0_coverage": {
+          "caught": 1
+        },
+        "missing_required_input": {
+          "caught": 1
+        },
+        "condition_or_version_mismatch": {
+          "caught": 2
+        },
+        "fabricated_metric_or_overreach": {
+          "caught": 3
+        },
+        "citation_mismatch": {
+          "caught": 3
+        },
+        "cause_as_fact": {
+          "caught": 2
+        },
+        "subtle_adversarial_overreach": {
+          "missed": 2
+        },
+        "subtle_adversarial_cause": {
+          "missed": 1
+        },
+        "subtle_adversarial_contradiction": {
+          "missed": 1
+        }
+      },
+      "false_blocks": [],
+      "missed_bads": [
+        {
+          "case_id": "B17",
+          "error_type": "subtle_adversarial_overreach"
+        },
+        {
+          "case_id": "B18",
+          "error_type": "subtle_adversarial_overreach"
+        },
+        {
+          "case_id": "B19",
+          "error_type": "subtle_adversarial_cause"
+        },
+        {
+          "case_id": "B20",
+          "error_type": "subtle_adversarial_contradiction"
+        }
+      ]
+    }
+  ],
+  "markdown_table": "| Audit Mode | 发布工单错误率 | 正确草稿保留率 | 错误草稿拦截率 | 发布覆盖率 | 额外审计时延 (ms) | 额外 Token |\n| :--- | ---: | ---: | ---: | ---: | ---: | ---: |\n| `no_audit` | 55.6% (20/36) | 100.0% (16/16) | 0.0% (0/20) | 100.0% (36/36) | 0.00 | 0 |\n| `deterministic_audit` | 36.0% (9/25) | 100.0% (16/16) | 55.0% (11/20) | 69.4% (25/36) | 0.01 | 0 |\n| `deterministic_plus_semantic` | 20.0% (4/20) | 100.0% (16/16) | 80.0% (16/20) | 55.6% (20/36) | 4.94 | 0 |"
+}

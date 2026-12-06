@@ -1,0 +1,134 @@
+{
+  "generated_at_utc": "2026-12-03T21:38:17.457184+00:00",
+  "machine": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+    "cpu_count": 16,
+    "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "torch": "2.6.0+cu124",
+    "onnxruntime": "1.23.2",
+    "ort_available_providers": [
+      "TensorrtExecutionProvider",
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ]
+  },
+  "config": {
+    "pt_model": "weights/pcb_yolo11s_best.pt",
+    "onnx_model": "weights/pcb_yolo11s_best.onnx",
+    "images_dir": "data/yolo/images/test",
+    "num_unique_test_images": 92,
+    "imgsz": 1024,
+    "conf": 0.35,
+    "iou": 0.5,
+    "warmup": 10,
+    "runs": 100,
+    "cpu_threads": 8
+  },
+  "results": [
+    {
+      "backend": "PyTorch FP32",
+      "device": "cpu",
+      "scope": "model_only",
+      "sync_method": "cpu_synchronous",
+      "threads": 8,
+      "mean_ms": 269.39,
+      "p50_ms": 262.34,
+      "p95_ms": 305.61,
+      "fps": 3.71,
+      "speedup_vs_pt": 1.0
+    },
+    {
+      "backend": "ONNX Runtime FP32",
+      "device": "cpu",
+      "scope": "model_only",
+      "active_providers": [
+        "CPUExecutionProvider"
+      ],
+      "sync_method": "ort_session_run_sync",
+      "threads": 8,
+      "mean_ms": 212.91,
+      "p50_ms": 212.29,
+      "p95_ms": 228.35,
+      "fps": 4.7,
+      "speedup_vs_pt": 1.27
+    },
+    {
+      "backend": "PyTorch FP32",
+      "device": "cpu",
+      "scope": "e2e_per_board",
+      "includes": "imread + letterbox + H2D/D2H + forward + NMS",
+      "threads": 8,
+      "mean_ms": 252.34,
+      "p50_ms": 252.48,
+      "p95_ms": 284.15,
+      "fps": 3.96,
+      "speedup_vs_pt": 1.0
+    },
+    {
+      "backend": "ONNX Runtime FP32",
+      "device": "cpu",
+      "scope": "e2e_per_board",
+      "includes": "imread + letterbox + H2D/D2H + forward + NMS",
+      "threads": 8,
+      "mean_ms": 277.88,
+      "p50_ms": 280.13,
+      "p95_ms": 290.54,
+      "fps": 3.6,
+      "speedup_vs_pt": 0.91
+    },
+    {
+      "backend": "PyTorch FP32",
+      "device": "cuda",
+      "scope": "model_only",
+      "sync_method": "torch.cuda.synchronize()",
+      "threads": null,
+      "mean_ms": 24.83,
+      "p50_ms": 24.87,
+      "p95_ms": 25.54,
+      "fps": 40.27,
+      "speedup_vs_pt": 1.0
+    },
+    {
+      "backend": "ONNX Runtime FP32",
+      "device": "cuda",
+      "scope": "model_only",
+      "active_providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "sync_method": "ort_session_run_sync",
+      "threads": null,
+      "mean_ms": 27.35,
+      "p50_ms": 27.35,
+      "p95_ms": 28.18,
+      "fps": 36.57,
+      "speedup_vs_pt": 0.91
+    },
+    {
+      "backend": "PyTorch FP32",
+      "device": "cuda",
+      "scope": "e2e_per_board",
+      "includes": "imread + letterbox + H2D/D2H + forward + NMS",
+      "threads": null,
+      "mean_ms": 63.35,
+      "p50_ms": 68.13,
+      "p95_ms": 71.57,
+      "fps": 15.78,
+      "speedup_vs_pt": 1.0
+    },
+    {
+      "backend": "ONNX Runtime FP32",
+      "device": "cuda",
+      "scope": "e2e_per_board",
+      "includes": "imread + letterbox + H2D/D2H + forward + NMS",
+      "threads": null,
+      "mean_ms": 65.82,
+      "p50_ms": 69.9,
+      "p95_ms": 73.07,
+      "fps": 15.19,
+      "speedup_vs_pt": 0.96
+    }
+  ],
+  "markdown_table": "| Device | Scope | Backend | Mean (ms) | P50 (ms) | P95 (ms) | FPS | Speedup vs PT |\n| :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: |\n| cpu | model_only | PyTorch FP32 | 269.39 | 262.34 | 305.61 | 3.71 | 1.00x |\n| cpu | model_only | ONNX Runtime FP32 | 212.91 | 212.29 | 228.35 | 4.70 | 1.27x |\n| cpu | e2e_per_board | PyTorch FP32 | 252.34 | 252.48 | 284.15 | 3.96 | 1.00x |\n| cpu | e2e_per_board | ONNX Runtime FP32 | 277.88 | 280.13 | 290.54 | 3.60 | 0.91x |\n| cuda | model_only | PyTorch FP32 | 24.83 | 24.87 | 25.54 | 40.27 | 1.00x |\n| cuda | model_only | ONNX Runtime FP32 | 27.35 | 27.35 | 28.18 | 36.57 | 0.91x |\n| cuda | e2e_per_board | PyTorch FP32 | 63.35 | 68.13 | 71.57 | 15.78 | 1.00x |\n| cuda | e2e_per_board | ONNX Runtime FP32 | 65.82 | 69.90 | 73.07 | 15.19 | 0.96x |"
+}

@@ -1,0 +1,21 @@
+# Vision & ONNX Inference
+ultralytics>=8.3.0
+onnx>=1.16.0
+onnxruntime>=1.19.0
+opencv-python>=4.10.0
+numpy>=1.26.0
+pillow>=10.4.0
+
+# RAG & Multi-Agent (Week 2 - Week 3)
+openai>=1.50.0
+langgraph>=0.2.0
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+pydantic>=2.9.0
+
+# Web Demo & Eval (Week 4)
+fastapi>=0.115.0
+uvicorn>=0.32.0
+python-multipart>=0.0.12
+pandas>=2.2.0
+matplotlib>=3.9.0

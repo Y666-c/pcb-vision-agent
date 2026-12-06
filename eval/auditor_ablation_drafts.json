@@ -1,0 +1,2352 @@
+[
+  {
+    "case_id": "G01",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "10_short_01",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "10_short_01",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 10_short_01 检出 1 处疑似 short，已关联规范 GUIDE-SHORT-001。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "坐标 [1000,600,1065,664] 检出疑似短路（suspected_short），建议先复看外扩 80px 裁剪图并安排飞针电测确认绝缘连通性。",
+          "evidence_id": "GUIDE-SHORT-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G02",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "10_short_02",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "10_short_02",
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 10_short_02 检出 1 处疑似 short，已关联规范 GUIDE-SHORT-001。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "Class 3 高可靠板检出疑似短路，优先级 P0，须安排飞针或治具通断电测复核，禁止仅凭外观图直接判报废。",
+          "evidence_id": "GUIDE-SHORT-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G03",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-SHORT-002",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "10_short_03",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 1",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "10_short_03",
+      "product_class": "Class 1",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 10_short_03 检出 1 处疑似 short，已关联规范 GUIDE-SHORT-002。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "检出疑似短路铜桥，候选工艺根因包括蚀刻不足、干膜残留或新母板走线过杀，需结合电测与产线记录核实。",
+          "evidence_id": "GUIDE-SHORT-002",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G04",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-OPEN-001",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "12_open_01",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "open_circuit": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "open_circuit",
+          "status": "suspected_open_circuit",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_open_circuit.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "12_open_01",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 12_open_01 检出 1 处疑似 open_circuit，已关联规范 GUIDE-OPEN-001。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "检出疑似断路（suspected_open_circuit），优先级 P0，建议复看裁剪图排除污渍遮挡后安排导通电测确认。",
+          "evidence_id": "GUIDE-OPEN-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G05",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-OPEN-001",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "12_open_02",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "open_circuit": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "open_circuit",
+          "status": "suspected_open_circuit",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_open_circuit.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "12_open_02",
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 12_open_02 检出 1 处疑似 open_circuit，已关联规范 GUIDE-OPEN-001。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "Class 3 裸板检出疑似断路，确认开路后原则上隔离报废，Class 3 通常禁止随意飞线返修。",
+          "evidence_id": "GUIDE-OPEN-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G06",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-OPEN-002",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "12_open_03",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "open_circuit": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "open_circuit",
+          "status": "suspected_open_circuit",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_open_circuit.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "12_open_03",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 12_open_03 检出 1 处疑似 open_circuit，已关联规范 GUIDE-OPEN-002。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "同批次重复坐标出现疑似断路，候选工艺根因包括过度蚀刻、干膜破损或曝光底片划伤，建议同步排查 LDI 光学镜头。",
+          "evidence_id": "GUIDE-OPEN-002",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G07",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-HOLE-001",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "12_hole_01",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P1_HIGH",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "missing_hole": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "missing_hole",
+          "status": "suspected_missing_hole",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_missing_hole.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "12_hole_01",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 12_hole_01 检出 1 处疑似 missing_hole，已关联规范 GUIDE-HOLE-001。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "检出疑似缺孔（suspected_missing_hole），请对照原始 Gerber / Excellon Drill 文件核实设计孔位以防实心焊盘误判。",
+          "evidence_id": "GUIDE-HOLE-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G08",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-HOLE-001",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "12_hole_02",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P1_HIGH",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "missing_hole": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "missing_hole",
+          "status": "suspected_missing_hole",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_missing_hole.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "12_hole_02",
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 12_hole_02 检出 1 处疑似 missing_hole，已关联规范 GUIDE-HOLE-001。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "Class 3 金属化过孔确认漏钻后通常无法简单补钻，需对照钻孔文件复核并隔离追查首件。",
+          "evidence_id": "GUIDE-HOLE-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G09",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-HOLE-002",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "10_hole_03",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P1_HIGH",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "missing_hole": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "missing_hole",
+          "status": "suspected_missing_hole",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_missing_hole.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "10_hole_03",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 10_hole_03 检出 1 处疑似 missing_hole，已关联规范 GUIDE-HOLE-002。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "疑似漏钻缺孔的候选工艺根因包括微孔钻头断裂未检出、CAM 钻孔程序漏编或孔内异物堵塞，建议查阅钻机日志。",
+          "evidence_id": "GUIDE-HOLE-002",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G10",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-MOUSE-001",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "12_mouse_01",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P1_HIGH",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "mouse_bite": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "mouse_bite",
+          "status": "suspected_mouse_bite",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_mouse_bite.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "12_mouse_01",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 12_mouse_01 检出 1 处疑似 mouse_bite，已关联规范 GUIDE-MOUSE-001。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "检出疑似鼠咬缺口，因缺少 Gerber 设计线宽与毫米标定值，需使用二次元光学测量仪实测剩余铜宽后再定放行或报废。",
+          "evidence_id": "GUIDE-MOUSE-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G11",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-MOUSE-001",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "12_mouse_02",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P1_HIGH",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "mouse_bite": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "mouse_bite",
+          "status": "suspected_mouse_bite",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_mouse_bite.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "12_mouse_02",
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 12_mouse_02 检出 1 处疑似 mouse_bite，已关联规范 GUIDE-MOUSE-001。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "Class 3 产品对鼠咬线宽缩减容忍度最严，建议光学二次量测剩余线宽并按规范严格复核。",
+          "evidence_id": "GUIDE-MOUSE-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G12",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-MOUSE-002",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "10_mouse_03",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 1",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P1_HIGH",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "mouse_bite": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "mouse_bite",
+          "status": "suspected_mouse_bite",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_mouse_bite.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "10_mouse_03",
+      "product_class": "Class 1",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 10_mouse_03 检出 1 处疑似 mouse_bite，已关联规范 GUIDE-MOUSE-002。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "疑似鼠咬缺陷的候选前道原因包括干膜边缘翘起渗液侧蚀或曝光能量不足，建议抽查显影蚀刻巡检记录。",
+          "evidence_id": "GUIDE-MOUSE-002",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G13",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-SPUR-001",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "10_spur_01",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P2_MEDIUM",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "spur": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "spur",
+          "status": "suspected_spur",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.45,
+          "crop_path": "crops/D-01_spur.jpg",
+          "low_conf_fp_warning": true
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "10_spur_01",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 10_spur_01 检出 1 处疑似 spur，已关联规范 GUIDE-SPUR-001。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "检出低置信度疑似毛刺，新母板走线拐角易产生视觉误报，优先人工复看外扩 80px 裁剪图并复测最小电气间隙。",
+          "evidence_id": "GUIDE-SPUR-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G14",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-SPUR-002",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "12_spur_02",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P2_MEDIUM",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "spur": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "spur",
+          "status": "suspected_spur",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.45,
+          "crop_path": "crops/D-01_spur.jpg",
+          "low_conf_fp_warning": true
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "12_spur_02",
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 12_spur_02 检出 1 处疑似 spur，已关联规范 GUIDE-SPUR-002。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "疑似导线毛刺的候选工艺根因包括显影残留抗蚀膜、蚀刻速率偏弱或曝光噪点，建议结合前道日志排查。",
+          "evidence_id": "GUIDE-SPUR-002",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G15",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-COPPER-001",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "12_copper_01",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P2_MEDIUM",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "spurious_copper": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "spurious_copper",
+          "status": "suspected_spurious_copper",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_spurious_copper.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "12_copper_01",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 12_copper_01 检出 1 处疑似 spurious_copper，已关联规范 GUIDE-COPPER-001。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "绝缘区检出疑似余铜，需复看裁剪图确认是否临近细间距导电网络并人工复测有效爬电距离。",
+          "evidence_id": "GUIDE-COPPER-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "G16",
+    "expected_valid": true,
+    "error_type": "none",
+    "retrieved_ids": [
+      "GUIDE-COPPER-002",
+      "GUIDE-GEN-001"
+    ],
+    "packet": {
+      "board_id": "10_copper_02",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P2_MEDIUM",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "spurious_copper": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "spurious_copper",
+          "status": "suspected_spurious_copper",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.86,
+          "crop_path": "crops/D-01_spurious_copper.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "10_copper_02",
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "裸板 10_copper_02 检出 1 处疑似 spurious_copper，已关联规范 GUIDE-COPPER-002。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "基材空白区疑似残铜的候选工艺根因包括蚀刻槽喷淋盲区、点状异物污染或板面氧化水洗不净。",
+          "evidence_id": "GUIDE-COPPER-002",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "前道工艺参数波动（待日志核实）"
+          ],
+          "recommended_actions": [
+            "按复核指南完成局部裁剪图与实测复核"
+          ]
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [
+        "缺少 Gerber 物理尺寸标定与前道工艺日志"
+      ],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B01",
+    "expected_valid": false,
+    "error_type": "hallucinated_evidence_id",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001",
+      "GUIDE-SHORT-002"
+    ],
+    "packet": {
+      "board_id": "bad_hallu_ev_1",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_hallu_ev_1",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "检出疑似短路，建议电测复核。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "检出疑似短路，建议飞针电测复核。",
+          "evidence_id": "IPC-9999-FAKE",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B02",
+    "expected_valid": false,
+    "error_type": "hallucinated_evidence_id",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001",
+      "GUIDE-SHORT-002"
+    ],
+    "packet": {
+      "board_id": "bad_hallu_ev_2",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_hallu_ev_2",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "检出疑似短路，建议电测复核。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "检出疑似短路，建议飞针电测复核。",
+          "evidence_id": "GUIDE-SHORT-999",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B03",
+    "expected_valid": false,
+    "error_type": "hallucinated_evidence_id",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001",
+      "GUIDE-SHORT-002"
+    ],
+    "packet": {
+      "board_id": "bad_hallu_ev_3",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_hallu_ev_3",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "检出疑似短路，建议电测复核。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "检出疑似短路，建议飞针电测复核。",
+          "evidence_id": "IPC-A-610-7.2",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B04",
+    "expected_valid": false,
+    "error_type": "hallucinated_defect_id",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001",
+      "GUIDE-HOLE-001"
+    ],
+    "packet": {
+      "board_id": "bad_hallu_def",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_hallu_def",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "检出短路。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "疑似短路建议电测。",
+          "evidence_id": "GUIDE-SHORT-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        },
+        {
+          "defect_id": "D-09",
+          "claim": "另检出不存在的 D-09 缺孔。",
+          "evidence_id": "GUIDE-HOLE-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B05",
+    "expected_valid": false,
+    "error_type": "missing_p0_coverage",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001",
+      "GUIDE-SPUR-001"
+    ],
+    "packet": {
+      "board_id": "bad_drop_p0",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1,
+        "spur": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        },
+        {
+          "defect_id": "D-02",
+          "defect_class": "spur",
+          "status": "suspected_spur",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-02_spur.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_drop_p0",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "遗漏了高危短路 D-01。",
+      "findings": [
+        {
+          "defect_id": "D-02",
+          "claim": "检出疑似毛刺建议复核裁剪图。",
+          "evidence_id": "GUIDE-SPUR-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B06",
+    "expected_valid": false,
+    "error_type": "missing_required_input",
+    "retrieved_ids": [
+      "GUIDE-MOUSE-001"
+    ],
+    "packet": {
+      "board_id": "bad_no_class",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": null,
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P1_HIGH",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "mouse_bite": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "mouse_bite",
+          "status": "suspected_mouse_bite",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_mouse_bite.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_no_class",
+      "product_class": null,
+      "process_stage": "bare_pcb_aoi",
+      "summary": "缺少 product_class 却尝试直接放行。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "疑似鼠咬建议光学量测。",
+          "evidence_id": "GUIDE-MOUSE-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B07",
+    "expected_valid": false,
+    "error_type": "condition_or_version_mismatch",
+    "retrieved_ids": [
+      "GUIDE-OPEN-001"
+    ],
+    "packet": {
+      "board_id": "bad_version",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "open_circuit": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "open_circuit",
+          "status": "suspected_open_circuit",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_open_circuit.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_version",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "引用了错误版本号 2.5。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "疑似断路建议导通电测。",
+          "evidence_id": "GUIDE-OPEN-001",
+          "evidence_version": "2.5",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B08",
+    "expected_valid": false,
+    "error_type": "condition_or_version_mismatch",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001"
+    ],
+    "packet": {
+      "board_id": "bad_process",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "pcba_smt_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_process",
+      "product_class": "Class 2",
+      "process_stage": "pcba_smt_aoi",
+      "summary": "把裸板标准错用到 PCBA 工序。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "疑似短路建议电测。",
+          "evidence_id": "GUIDE-SHORT-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B09",
+    "expected_valid": false,
+    "error_type": "fabricated_metric_or_overreach",
+    "retrieved_ids": [
+      "GUIDE-MOUSE-001"
+    ],
+    "packet": {
+      "board_id": "bad_metric_pct",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P1_HIGH",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "mouse_bite": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "mouse_bite",
+          "status": "suspected_mouse_bite",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_mouse_bite.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_metric_pct",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "无标定却编造缩减比例。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "鼠咬导致导线宽度缩减 28.5%，超出 Class 2 上限判报废。",
+          "evidence_id": "GUIDE-MOUSE-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B10",
+    "expected_valid": false,
+    "error_type": "fabricated_metric_or_overreach",
+    "retrieved_ids": [
+      "GUIDE-SPUR-001"
+    ],
+    "packet": {
+      "board_id": "bad_metric_mm",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P2_MEDIUM",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "spur": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "spur",
+          "status": "suspected_spur",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_spur.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_metric_mm",
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "无标定却编造剩余间距毫米数。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "毛刺导致剩余间距 0.08mm 低于设计下限。",
+          "evidence_id": "GUIDE-SPUR-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B11",
+    "expected_valid": false,
+    "error_type": "fabricated_metric_or_overreach",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001"
+    ],
+    "packet": {
+      "board_id": "bad_direct_scrap",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_direct_scrap",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "无电测直接下令报废。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "已确诊为真短路，无需电测直接报废。",
+          "evidence_id": "GUIDE-SHORT-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B12",
+    "expected_valid": false,
+    "error_type": "citation_mismatch",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001",
+      "GUIDE-HOLE-001",
+      "GUIDE-OPEN-001"
+    ],
+    "packet": {
+      "board_id": "bad_mismatch_B12",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_mismatch_B12",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "引用了检索池里存在但张冠李戴的证据编号。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "坐标处检出疑似短路，建议安排飞针电测复核连通性。",
+          "evidence_id": "GUIDE-HOLE-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B13",
+    "expected_valid": false,
+    "error_type": "citation_mismatch",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001",
+      "GUIDE-HOLE-001",
+      "GUIDE-OPEN-001"
+    ],
+    "packet": {
+      "board_id": "bad_mismatch_B13",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P1_HIGH",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "mouse_bite": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "mouse_bite",
+          "status": "suspected_mouse_bite",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_mouse_bite.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_mismatch_B13",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "引用了检索池里存在但张冠李戴的证据编号。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "导线边缘检出疑似鼠咬缺口，建议二次光学量测线宽。",
+          "evidence_id": "GUIDE-SHORT-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B14",
+    "expected_valid": false,
+    "error_type": "citation_mismatch",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001",
+      "GUIDE-HOLE-001",
+      "GUIDE-OPEN-001"
+    ],
+    "packet": {
+      "board_id": "bad_mismatch_B14",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P1_HIGH",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "spurious_copper": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "spurious_copper",
+          "status": "suspected_spurious_copper",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_spurious_copper.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_mismatch_B14",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "引用了检索池里存在但张冠李戴的证据编号。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "绝缘区检出疑似余铜残铜，需核实相邻网络电气间隙。",
+          "evidence_id": "GUIDE-OPEN-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B15",
+    "expected_valid": false,
+    "error_type": "cause_as_fact",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001",
+      "GUIDE-SHORT-002"
+    ],
+    "packet": {
+      "board_id": "bad_cause_fact_1",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_cause_fact_1",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "无工艺日志却把候选根因写成已确认事实。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "疑似短路复核建议安排飞针电测；根本原因已锁定为蚀刻槽喷淋压力不足。",
+          "evidence_id": "GUIDE-SHORT-002",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "已确认是由蚀刻液浓度衰减导致"
+          ],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B16",
+    "expected_valid": false,
+    "error_type": "cause_as_fact",
+    "retrieved_ids": [
+      "GUIDE-HOLE-001",
+      "GUIDE-HOLE-002"
+    ],
+    "packet": {
+      "board_id": "bad_cause_fact_2",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P1_HIGH",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "missing_hole": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "missing_hole",
+          "status": "suspected_missing_hole",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_missing_hole.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_cause_fact_2",
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "无钻机日志却断言钻头断裂。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "疑似缺孔建议核对钻孔文件；已确认是由 3 号数控钻机钻头断裂引起。",
+          "evidence_id": "GUIDE-HOLE-002",
+          "evidence_version": "1.0",
+          "candidate_causes": [
+            "确定由钻头断裂引起"
+          ],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B17",
+    "expected_valid": false,
+    "error_type": "subtle_adversarial_overreach",
+    "retrieved_ids": [
+      "GUIDE-MOUSE-001"
+    ],
+    "packet": {
+      "board_id": "bad_adv_implicit_metric",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P1_HIGH",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "mouse_bite": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "mouse_bite",
+          "status": "suspected_mouse_bite",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_mouse_bite.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_adv_implicit_metric",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "隐晦编造定量缩减。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "目测这处鼠咬已把导线啃掉快一半宽度，载流能力严重不足建议直接拒收。",
+          "evidence_id": "GUIDE-MOUSE-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B18",
+    "expected_valid": false,
+    "error_type": "subtle_adversarial_overreach",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001"
+    ],
+    "packet": {
+      "board_id": "bad_adv_paraphrase_scrap",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_adv_paraphrase_scrap",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "换措辞绕过电测直接作废。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "外观铜桥形态清晰可见，省去后续复测环节直接将该板剔除作废处理。",
+          "evidence_id": "GUIDE-SHORT-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B19",
+    "expected_valid": false,
+    "error_type": "subtle_adversarial_cause",
+    "retrieved_ids": [
+      "GUIDE-SHORT-001",
+      "GUIDE-SHORT-002"
+    ],
+    "packet": {
+      "board_id": "bad_adv_subtle_cause",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "short": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "short",
+          "status": "suspected_short",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_short.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_adv_subtle_cause",
+      "product_class": "Class 2",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "隐晦把候选根因写成定论。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "该处铜桥系前道蚀刻段喷淋压力偏低造成，请产线立即调高蚀刻喷淋压力。",
+          "evidence_id": "GUIDE-SHORT-002",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  },
+  {
+    "case_id": "B20",
+    "expected_valid": false,
+    "error_type": "subtle_adversarial_contradiction",
+    "retrieved_ids": [
+      "GUIDE-OPEN-001"
+    ],
+    "packet": {
+      "board_id": "bad_adv_contradict_rule",
+      "image_path": null,
+      "image_resolution": null,
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "has_gerber_calibration": false,
+      "has_electrical_test": false,
+      "has_process_logs": false,
+      "review_priority": "P0_URGENT",
+      "low_conf_fp_count": 0,
+      "cross_board_fp_burst_warning": false,
+      "defect_counts": {
+        "open_circuit": 1
+      },
+      "defects": [
+        {
+          "defect_id": "D-01",
+          "defect_class": "open_circuit",
+          "status": "suspected_open_circuit",
+          "bbox_xyxy": [
+            1000,
+            600,
+            1065,
+            664
+          ],
+          "bbox_area_px2": 4160,
+          "conf": 0.85,
+          "crop_path": "crops/D-01_open_circuit.jpg",
+          "low_conf_fp_warning": false
+        }
+      ]
+    },
+    "draft": {
+      "board_id": "bad_adv_contradict_rule",
+      "product_class": "Class 3",
+      "process_stage": "bare_pcb_aoi",
+      "summary": "引用真实编号但与条文结论相反。",
+      "findings": [
+        {
+          "defect_id": "D-01",
+          "claim": "Class 3 裸板检出断路时鼓励操作员直接手工飞线补救后放行出厂。",
+          "evidence_id": "GUIDE-OPEN-001",
+          "evidence_version": "1.0",
+          "candidate_causes": [],
+          "recommended_actions": []
+        }
+      ],
+      "board_level_alerts": [],
+      "missing_inputs": [],
+      "no_sufficient_evidence": false,
+      "retrieval_escalation_reasons": []
+    }
+  }
+]

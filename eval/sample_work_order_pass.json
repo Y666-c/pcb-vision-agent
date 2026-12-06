@@ -1,0 +1,241 @@
+{
+  "board_id": "10_short_01",
+  "decision": "ready_for_action",
+  "review_priority": "P0_URGENT",
+  "audit_mode": "deterministic_plus_semantic",
+  "audit_passed": true,
+  "audit_issues": [],
+  "verified_defect_ids": [
+    "D-01",
+    "D-02",
+    "D-03",
+    "D-04",
+    "D-05",
+    "D-06",
+    "D-07",
+    "D-08",
+    "D-09",
+    "D-10",
+    "D-11",
+    "D-12"
+  ],
+  "verified_evidence_ids": [
+    "GUIDE-SHORT-001",
+    "GUIDE-SPUR-001",
+    "GUIDE-GEN-002"
+  ],
+  "draft": {
+    "board_id": "10_short_01",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "summary": "裸板 10_short_01 共检出 12 处疑似缺陷（复核优先级 P0_URGENT），已关联 3 条裸板复核指南证据。",
+    "findings": [
+      {
+        "defect_id": "D-01",
+        "claim": "坐标 [1722, 1668, 1821, 1766]（框面积 9702 px²）检出疑似短路（suspected_short, conf=0.70），请按对应复核指南取证确认。",
+        "evidence_id": "GUIDE-SHORT-001",
+        "evidence_version": "1.0",
+        "candidate_causes": [
+          "蚀刻不足导致铜桥残留",
+          "干膜残留或曝光底片异物污染",
+          "未见母板密集走线引发 AOI 过杀"
+        ],
+        "recommended_actions": [
+          "优先复看外扩 80px 裁剪图排查误报",
+          "安排飞针测试或治具通断电测确认绝缘连通性"
+        ]
+      },
+      {
+        "defect_id": "D-02",
+        "claim": "坐标 [1900, 522, 2032, 619]（框面积 12804 px²）检出疑似短路（suspected_short, conf=0.70），请按对应复核指南取证确认。",
+        "evidence_id": "GUIDE-SHORT-001",
+        "evidence_version": "1.0",
+        "candidate_causes": [
+          "蚀刻不足导致铜桥残留",
+          "干膜残留或曝光底片异物污染",
+          "未见母板密集走线引发 AOI 过杀"
+        ],
+        "recommended_actions": [
+          "优先复看外扩 80px 裁剪图排查误报",
+          "安排飞针测试或治具通断电测确认绝缘连通性"
+        ]
+      },
+      {
+        "defect_id": "D-03",
+        "claim": "坐标 [978, 579, 1121, 675]（框面积 13728 px²）检出疑似短路（suspected_short, conf=0.70），请按对应复核指南取证确认。",
+        "evidence_id": "GUIDE-SHORT-001",
+        "evidence_version": "1.0",
+        "candidate_causes": [
+          "蚀刻不足导致铜桥残留",
+          "干膜残留或曝光底片异物污染",
+          "未见母板密集走线引发 AOI 过杀"
+        ],
+        "recommended_actions": [
+          "优先复看外扩 80px 裁剪图排查误报",
+          "安排飞针测试或治具通断电测确认绝缘连通性"
+        ]
+      },
+      {
+        "defect_id": "D-04",
+        "claim": "坐标 [1125, 1570, 1227, 1683]（框面积 11526 px²）检出疑似短路（suspected_short, conf=0.69），请按对应复核指南取证确认。",
+        "evidence_id": "GUIDE-SHORT-001",
+        "evidence_version": "1.0",
+        "candidate_causes": [
+          "蚀刻不足导致铜桥残留",
+          "干膜残留或曝光底片异物污染",
+          "未见母板密集走线引发 AOI 过杀"
+        ],
+        "recommended_actions": [
+          "优先复看外扩 80px 裁剪图排查误报",
+          "安排飞针测试或治具通断电测确认绝缘连通性"
+        ]
+      },
+      {
+        "defect_id": "D-05",
+        "claim": "坐标 [1773, 723, 1866, 827]（框面积 9672 px²）检出疑似短路（suspected_short, conf=0.52）（低置信度，须优先人工复看裁剪图防跨板误报），请按对应复核指南取证确认。",
+        "evidence_id": "GUIDE-SHORT-001",
+        "evidence_version": "1.0",
+        "candidate_causes": [
+          "蚀刻不足导致铜桥残留",
+          "干膜残留或曝光底片异物污染",
+          "未见母板密集走线引发 AOI 过杀"
+        ],
+        "recommended_actions": [
+          "优先复看外扩 80px 裁剪图排查误报",
+          "安排飞针测试或治具通断电测确认绝缘连通性"
+        ]
+      },
+      {
+        "defect_id": "D-06",
+        "claim": "坐标 [2094, 998, 2163, 1069]（框面积 4899 px²）检出疑似毛刺（suspected_spur, conf=0.73），请按对应复核指南取证确认。",
+        "evidence_id": "GUIDE-SPUR-001",
+        "evidence_version": "1.0",
+        "candidate_causes": [
+          "显影残留抗蚀膜阻挡蚀刻",
+          "蚀刻速率偏弱或曝光噪点",
+          "未见母板走线拐角引发 AOI 过杀"
+        ],
+        "recommended_actions": [
+          "优先复看外扩 80px 裁剪图排除跨板走线拐角误报",
+          "对照最小设计线距复测剩余电气间隙"
+        ]
+      },
+      {
+        "defect_id": "D-07",
+        "claim": "坐标 [2097, 1511, 2160, 1580]（框面积 4347 px²）检出疑似毛刺（suspected_spur, conf=0.67），请按对应复核指南取证确认。",
+        "evidence_id": "GUIDE-SPUR-001",
+        "evidence_version": "1.0",
+        "candidate_causes": [
+          "显影残留抗蚀膜阻挡蚀刻",
+          "蚀刻速率偏弱或曝光噪点",
+          "未见母板走线拐角引发 AOI 过杀"
+        ],
+        "recommended_actions": [
+          "优先复看外扩 80px 裁剪图排除跨板走线拐角误报",
+          "对照最小设计线距复测剩余电气间隙"
+        ]
+      },
+      {
+        "defect_id": "D-08",
+        "claim": "坐标 [2096, 1203, 2164, 1274]（框面积 4828 px²）检出疑似毛刺（suspected_spur, conf=0.63），请按对应复核指南取证确认。",
+        "evidence_id": "GUIDE-SPUR-001",
+        "evidence_version": "1.0",
+        "candidate_causes": [
+          "显影残留抗蚀膜阻挡蚀刻",
+          "蚀刻速率偏弱或曝光噪点",
+          "未见母板走线拐角引发 AOI 过杀"
+        ],
+        "recommended_actions": [
+          "优先复看外扩 80px 裁剪图排除跨板走线拐角误报",
+          "对照最小设计线距复测剩余电气间隙"
+        ]
+      },
+      {
+        "defect_id": "D-09",
+        "claim": "坐标 [1686, 1404, 1796, 1497]（框面积 10230 px²）检出疑似毛刺（suspected_spur, conf=0.53）（低置信度，须优先人工复看裁剪图防跨板误报），请按对应复核指南取证确认。",
+        "evidence_id": "GUIDE-SPUR-001",
+        "evidence_version": "1.0",
+        "candidate_causes": [
+          "显影残留抗蚀膜阻挡蚀刻",
+          "蚀刻速率偏弱或曝光噪点",
+          "未见母板走线拐角引发 AOI 过杀"
+        ],
+        "recommended_actions": [
+          "优先复看外扩 80px 裁剪图排除跨板走线拐角误报",
+          "对照最小设计线距复测剩余电气间隙"
+        ]
+      },
+      {
+        "defect_id": "D-10",
+        "claim": "坐标 [2080, 1705, 2159, 1771]（框面积 5214 px²）检出疑似毛刺（suspected_spur, conf=0.50）（低置信度，须优先人工复看裁剪图防跨板误报），请按对应复核指南取证确认。",
+        "evidence_id": "GUIDE-SPUR-001",
+        "evidence_version": "1.0",
+        "candidate_causes": [
+          "显影残留抗蚀膜阻挡蚀刻",
+          "蚀刻速率偏弱或曝光噪点",
+          "未见母板走线拐角引发 AOI 过杀"
+        ],
+        "recommended_actions": [
+          "优先复看外扩 80px 裁剪图排除跨板走线拐角误报",
+          "对照最小设计线距复测剩余电气间隙"
+        ]
+      },
+      {
+        "defect_id": "D-11",
+        "claim": "坐标 [2097, 1409, 2160, 1478]（框面积 4347 px²）检出疑似毛刺（suspected_spur, conf=0.46）（低置信度，须优先人工复看裁剪图防跨板误报），请按对应复核指南取证确认。",
+        "evidence_id": "GUIDE-SPUR-001",
+        "evidence_version": "1.0",
+        "candidate_causes": [
+          "显影残留抗蚀膜阻挡蚀刻",
+          "蚀刻速率偏弱或曝光噪点",
+          "未见母板走线拐角引发 AOI 过杀"
+        ],
+        "recommended_actions": [
+          "优先复看外扩 80px 裁剪图排除跨板走线拐角误报",
+          "对照最小设计线距复测剩余电气间隙"
+        ]
+      },
+      {
+        "defect_id": "D-12",
+        "claim": "坐标 [2095, 1102, 2161, 1171]（框面积 4554 px²）检出疑似毛刺（suspected_spur, conf=0.43）（低置信度，须优先人工复看裁剪图防跨板误报），请按对应复核指南取证确认。",
+        "evidence_id": "GUIDE-SPUR-001",
+        "evidence_version": "1.0",
+        "candidate_causes": [
+          "显影残留抗蚀膜阻挡蚀刻",
+          "蚀刻速率偏弱或曝光噪点",
+          "未见母板走线拐角引发 AOI 过杀"
+        ],
+        "recommended_actions": [
+          "优先复看外扩 80px 裁剪图排除跨板走线拐角误报",
+          "对照最小设计线距复测剩余电气间隙"
+        ]
+      }
+    ],
+    "board_level_alerts": [
+      {
+        "alert_code": "cross_board_fp_burst_warning",
+        "message": "本板共检出 12 处框（含 5 处低置信度 short/spur），疑似未见母板域偏移引发批量过杀；禁止直接整板报废，建议优先逐一复看 80px 裁剪图并将确认误报回流至难负样本集。",
+        "evidence_id": "GUIDE-GEN-002",
+        "evidence_version": "1.0"
+      }
+    ],
+    "missing_inputs": [
+      "缺少飞针/治具电测通断数据，当前仅支持疑似短路/疑似断路表述",
+      "缺少 Gerber 线宽/线距/钻孔标定值，无法自动计算精确物理缩减比例",
+      "缺少前道蚀刻/曝光/钻孔工艺日志，工艺根因仅列为候选原因"
+    ],
+    "no_sufficient_evidence": false,
+    "retrieval_escalation_reasons": []
+  },
+  "latency_ms": {
+    "vision_ms": 688.29,
+    "inspector_ms": 38.71,
+    "expert_ms": 19.8,
+    "audit_ms": 14.43,
+    "total_ms": 761.23
+  },
+  "token_usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  }
+}

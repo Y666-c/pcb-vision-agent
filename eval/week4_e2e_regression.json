@@ -1,0 +1,43 @@
+{
+  "generated_at_utc": "2026-12-06T18:55:45.270802+00:00",
+  "num_unique_images": 36,
+  "scenario_counts": {
+    "normal_bare_pcb": 28,
+    "missing_product_class": 4,
+    "out_of_scope_process": 4
+  },
+  "track_gt": {
+    "preset_route_accuracy": 1.0,
+    "preset_route_fraction": "36/36",
+    "json_roundtrip_valid_fraction": "36/36",
+    "first_case_after_init_ms": 68.1,
+    "subsequent_35_mean_ms": 56.09,
+    "subsequent_35_p95_ms": 68.39
+  },
+  "track_onnx_real": {
+    "preset_route_accuracy": 1.0,
+    "preset_route_fraction": "36/36",
+    "json_roundtrip_valid_fraction": "36/36",
+    "first_case_after_init_ms": 1009.32,
+    "subsequent_35_mean_ms": 169.05,
+    "subsequent_35_p95_ms": 193.06,
+    "vision_per_board": {
+      "board_10": {
+        "gt": 91,
+        "tp": 80,
+        "fn": 11,
+        "fp": 129
+      },
+      "board_12": {
+        "gt": 91,
+        "tp": 90,
+        "fn": 1,
+        "fp": 53
+      }
+    },
+    "burst_fp_alerts_triggered": {
+      "board_10": 16
+    },
+    "route_mismatches": []
+  }
+}

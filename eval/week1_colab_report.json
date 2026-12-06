@@ -1,0 +1,201 @@
+{
+  "env": {
+    "timestamp_utc": "2026-12-03T19:26:54.688925+00:00",
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "gpu_name": "Tesla T4",
+    "ultralytics": "8.4.226",
+    "onnxruntime": "1.32.0",
+    "ort_providers": [
+      "TensorrtExecutionProvider",
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "hf_repo": "KeenForgeAI/PKU-Market-PCB-corrected",
+    "hf_revision": "db5480263c692b04c682548fa3af6ce46ba0b626",
+    "split_preset": "board_disjoint_7_1_2",
+    "imgsz": 1024
+  },
+  "frozen_conf": 0.35,
+  "onnx_raw_parity": {
+    "max_abs_diff": 0.00018310546875,
+    "mean_abs_diff": 2.1589489733742084e-06
+  },
+  "test_pooled_pytorch": {
+    "mAP50": 0.8841,
+    "mAP50_95": 0.4603,
+    "per_class_ap50": {
+      "missing_hole": 0.9703,
+      "mouse_bite": 0.9694,
+      "open_circuit": 0.9753,
+      "short": 0.6691,
+      "spur": 0.7405,
+      "spurious_copper": 0.9803
+    }
+  },
+  "test_pooled_onnx": {
+    "mAP50": 0.8843,
+    "mAP50_95": 0.4606,
+    "per_class_ap50": {
+      "missing_hole": 0.9703,
+      "mouse_bite": 0.9704,
+      "open_circuit": 0.977,
+      "short": 0.7242,
+      "spur": 0.6874,
+      "spurious_copper": 0.9762
+    }
+  },
+  "test_pooled_delta_onnx_minus_pt": {
+    "mAP50": 0.0002,
+    "mAP50_95": 0.0003
+  },
+  "test_per_board_pytorch": {
+    "board_10": {
+      "mAP50": 0.8031,
+      "mAP50_95": 0.3892,
+      "per_class_ap50": {
+        "missing_hole": 0.9208,
+        "mouse_bite": 0.915,
+        "open_circuit": 0.9222,
+        "short": 0.5447,
+        "spur": 0.5171,
+        "spurious_copper": 0.9988
+      }
+    },
+    "board_12": {
+      "mAP50": 0.9725,
+      "mAP50_95": 0.5239,
+      "per_class_ap50": {
+        "missing_hole": 1.0,
+        "mouse_bite": 0.9953,
+        "open_circuit": 1.0,
+        "short": 0.8594,
+        "spur": 1.0,
+        "spurious_copper": 0.9804
+      }
+    }
+  },
+  "test_fixed_threshold_pytorch": {
+    "missing_hole": {
+      "tp": 74,
+      "fp": 0,
+      "fn": 3,
+      "gt": 77,
+      "recall": 0.961,
+      "precision": 1.0
+    },
+    "mouse_bite": {
+      "tp": 72,
+      "fp": 1,
+      "fn": 4,
+      "gt": 76,
+      "recall": 0.9474,
+      "precision": 0.9863
+    },
+    "open_circuit": {
+      "tp": 74,
+      "fp": 0,
+      "fn": 6,
+      "gt": 80,
+      "recall": 0.925,
+      "precision": 1.0
+    },
+    "short": {
+      "tp": 66,
+      "fp": 126,
+      "fn": 9,
+      "gt": 75,
+      "recall": 0.88,
+      "precision": 0.3438
+    },
+    "spur": {
+      "tp": 72,
+      "fp": 223,
+      "fn": 4,
+      "gt": 76,
+      "recall": 0.9474,
+      "precision": 0.2441
+    },
+    "spurious_copper": {
+      "tp": 81,
+      "fp": 56,
+      "fn": 0,
+      "gt": 81,
+      "recall": 1.0,
+      "precision": 0.5912
+    }
+  },
+  "test_fixed_threshold_onnx": {
+    "missing_hole": {
+      "tp": 74,
+      "fp": 0,
+      "fn": 3,
+      "gt": 77,
+      "recall": 0.961,
+      "precision": 1.0
+    },
+    "mouse_bite": {
+      "tp": 72,
+      "fp": 1,
+      "fn": 4,
+      "gt": 76,
+      "recall": 0.9474,
+      "precision": 0.9863
+    },
+    "open_circuit": {
+      "tp": 74,
+      "fp": 0,
+      "fn": 6,
+      "gt": 80,
+      "recall": 0.925,
+      "precision": 1.0
+    },
+    "short": {
+      "tp": 64,
+      "fp": 129,
+      "fn": 11,
+      "gt": 75,
+      "recall": 0.8533,
+      "precision": 0.3316
+    },
+    "spur": {
+      "tp": 73,
+      "fp": 224,
+      "fn": 3,
+      "gt": 76,
+      "recall": 0.9605,
+      "precision": 0.2458
+    },
+    "spurious_copper": {
+      "tp": 80,
+      "fp": 56,
+      "fn": 1,
+      "gt": 81,
+      "recall": 0.9877,
+      "precision": 0.5882
+    }
+  },
+  "test_short_side_buckets": {
+    "<16px": {
+      "tp": 10,
+      "gt": 10,
+      "recall": 1.0
+    },
+    "16-24px": {
+      "tp": 254,
+      "gt": 255,
+      "recall": 0.9961
+    },
+    "24-32px": {
+      "tp": 117,
+      "gt": 124,
+      "recall": 0.9435
+    },
+    ">=32px": {
+      "tp": 58,
+      "gt": 76,
+      "recall": 0.7632
+    }
+  }
+}

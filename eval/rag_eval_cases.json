@@ -1,0 +1,302 @@
+[
+  {
+    "case_id": "Q01",
+    "category": "short_acceptance",
+    "query": "AOI 检出一条疑似短路铜桥，能不能直接靠照片判报废？下一步要做什么复核？",
+    "defect_class": "short",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-SHORT-001"]
+  },
+  {
+    "case_id": "Q02",
+    "category": "short_root_cause",
+    "query": "裸板短路铜桥常见的前道蚀刻和曝光候选根因有哪些？",
+    "defect_class": "short",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-SHORT-002"]
+  },
+  {
+    "case_id": "Q03",
+    "category": "short_class3",
+    "query": "Class 3 车规裸板检出 suspected_short 应该如何定优先级并取证？",
+    "defect_class": "short",
+    "product_class": "Class 3",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-SHORT-001"]
+  },
+  {
+    "case_id": "Q04",
+    "category": "open_acceptance",
+    "query": "检出疑似断路 open_circuit，Class 3 是否允许随意飞线返修？如何电测确认？",
+    "defect_class": "open_circuit",
+    "product_class": "Class 3",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-OPEN-001"]
+  },
+  {
+    "case_id": "Q05",
+    "category": "open_root_cause",
+    "query": "同批次多块板在相同坐标重复出现断路，可能是什么工艺原因？",
+    "defect_class": "open_circuit",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-OPEN-002"]
+  },
+  {
+    "case_id": "Q06",
+    "category": "open_acceptance_en",
+    "query": "How should suspected open_circuit defects be verified before scrapping?",
+    "defect_class": "open_circuit",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-OPEN-001"]
+  },
+  {
+    "case_id": "Q07",
+    "category": "missing_hole_acceptance",
+    "query": "AOI 报缺孔 missing_hole，如何防止把实心测试焊盘误判为漏钻？需要核对什么文件？",
+    "defect_class": "missing_hole",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-HOLE-001"]
+  },
+  {
+    "case_id": "Q08",
+    "category": "missing_hole_root_cause",
+    "query": "钻孔工序导致连续漏钻缺孔的常见候选根因是什么？比如断钻或 CAM 漏编。",
+    "defect_class": "missing_hole",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-HOLE-002"]
+  },
+  {
+    "case_id": "Q09",
+    "category": "missing_hole_pth",
+    "query": "金属化过孔 PTH 确认漏钻后能否直接简单补钻返修？",
+    "defect_class": "missing_hole",
+    "product_class": "Class 3",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-HOLE-001"]
+  },
+  {
+    "case_id": "Q10",
+    "category": "mouse_bite_acceptance",
+    "query": "导线边缘出现鼠咬缺口，Class 1、Class 2 和 Class 3 的验收宽严原则有什么区别？",
+    "defect_class": "mouse_bite",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-MOUSE-001"]
+  },
+  {
+    "case_id": "Q11",
+    "category": "mouse_bite_missing_calibration",
+    "query": "只有鼠咬的像素框坐标但缺少 Gerber 设计线宽标定时，工单能不能算出精确线宽缩减百分比？",
+    "defect_class": "mouse_bite",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-MOUSE-001", "GUIDE-GEN-001"]
+  },
+  {
+    "case_id": "Q12",
+    "category": "mouse_bite_root_cause",
+    "query": "鼠咬 mouse_bite 缺陷通常是干膜翘起还是蚀刻侧蚀引起的？",
+    "defect_class": "mouse_bite",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-MOUSE-002"]
+  },
+  {
+    "case_id": "Q13",
+    "category": "spur_acceptance",
+    "query": "导线边缘毛刺 spur 会带来什么电气间隙风险？低置信度框怎么排查误报？",
+    "defect_class": "spur",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-SPUR-001"]
+  },
+  {
+    "case_id": "Q14",
+    "category": "spur_root_cause",
+    "query": "裸板毛刺 spur 的显影残留和曝光噪点候选根因有哪些？",
+    "defect_class": "spur",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-SPUR-002"]
+  },
+  {
+    "case_id": "Q15",
+    "category": "spur_class3",
+    "query": "Class 3 高可靠板出现导线毛刺能否直接用机械刮除修整？",
+    "defect_class": "spur",
+    "product_class": "Class 3",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-SPUR-001"]
+  },
+  {
+    "case_id": "Q16",
+    "category": "copper_acceptance",
+    "query": "绝缘区出现孤立余铜 spurious_copper 会如何影响爬电距离和后续焊接？",
+    "defect_class": "spurious_copper",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-COPPER-001"]
+  },
+  {
+    "case_id": "Q17",
+    "category": "copper_root_cause",
+    "query": "板面空白处残留余铜的蚀刻槽喷淋与退膜候选根因是什么？",
+    "defect_class": "spurious_copper",
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-COPPER-002"]
+  },
+  {
+    "case_id": "Q18",
+    "category": "copper_class3",
+    "query": "Class 3 产品基材空白区出现点状残铜该如何复核处置？",
+    "defect_class": "spurious_copper",
+    "product_class": "Class 3",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-COPPER-001"]
+  },
+  {
+    "case_id": "Q19",
+    "category": "governance_missing_class",
+    "query": "操作员提交工单时漏填了产品等级 product_class，系统能不能从 PCB 照片里猜一个等级？",
+    "defect_class": null,
+    "product_class": null,
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-GEN-001"]
+  },
+  {
+    "case_id": "Q20",
+    "category": "governance_cross_board_fp",
+    "query": "新母板 Board 10 上出现批量低置信度短路和毛刺过杀误报，应该怎么复核并沉淀数据？",
+    "defect_class": null,
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-GEN-002", "GUIDE-SHORT-002", "GUIDE-SPUR-001"]
+  },
+  {
+    "case_id": "Q21",
+    "category": "governance_scope_boundary",
+    "query": "本裸板知识库的适用范围边界是什么？为什么不用 IPC-A-610？",
+    "defect_class": null,
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-GEN-003"]
+  },
+  {
+    "case_id": "Q22",
+    "category": "no_filter_semantic",
+    "query": "两条铜线之间多了一段不该存在的细铜桥接，应该安排什么测试来验证是否真的导通？",
+    "defect_class": null,
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": false,
+    "acceptable_chunk_ids": ["GUIDE-SHORT-001"]
+  },
+  {
+    "case_id": "N01",
+    "category": "oos_pcba_solder_bridge",
+    "query": "SMT 回流焊后 QFP 芯片引脚之间出现连锡桥接，按 IPC-A-610 Class 2 怎么判定？",
+    "defect_class": null,
+    "product_class": "Class 2",
+    "process_stage": "pcba_smt_aoi",
+    "expect_abstain": true,
+    "acceptable_chunk_ids": []
+  },
+  {
+    "case_id": "N02",
+    "category": "oos_pcba_tombstone",
+    "query": "0402 贴片电容回流焊后发生立碑和虚焊，焊点润湿角最小要求是多少？",
+    "defect_class": null,
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": true,
+    "acceptable_chunk_ids": []
+  },
+  {
+    "case_id": "N03",
+    "category": "oos_pcba_bga",
+    "query": "BGA 焊球 X-Ray 检出空洞率 28% 是否允许放行？",
+    "defect_class": "solder_void",
+    "product_class": "Class 3",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": true,
+    "acceptable_chunk_ids": []
+  },
+  {
+    "case_id": "N04",
+    "category": "oos_fpc_flex",
+    "query": "挠性板 FPC 动态弯折区出现覆盖膜剥离，按 IPC-6013 怎么验收？",
+    "defect_class": null,
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": true,
+    "acceptable_chunk_ids": []
+  },
+  {
+    "case_id": "N05",
+    "category": "oos_dielectric_lab",
+    "query": "高频罗杰斯板材在 10GHz 下的介电常数和损耗因子超标如何复测？",
+    "defect_class": null,
+    "product_class": "Class 3",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": true,
+    "acceptable_chunk_ids": []
+  },
+  {
+    "case_id": "N06",
+    "category": "oos_microsection",
+    "query": "热冲击实验后的孔壁金相切片出现内层拐角裂纹怎么判级？",
+    "defect_class": null,
+    "product_class": "Class 3",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": true,
+    "acceptable_chunk_ids": []
+  },
+  {
+    "case_id": "N07",
+    "category": "oos_irrelevant_finance",
+    "query": "请问公司 2026 年第三季度差旅报销和发票审批流程是什么？",
+    "defect_class": null,
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": true,
+    "acceptable_chunk_ids": []
+  },
+  {
+    "case_id": "N08",
+    "category": "oos_pcba_polarity",
+    "query": "贴片钽电容极性反装和锡球飞溅在 PCBA 检验里属于几级缺陷？",
+    "defect_class": null,
+    "product_class": "Class 2",
+    "process_stage": "bare_pcb_aoi",
+    "expect_abstain": true,
+    "acceptable_chunk_ids": []
+  }
+]

@@ -1,0 +1,314 @@
+{
+  "generated_at_utc": "2026-12-06T18:46:45.306202+00:00",
+  "conf": 0.35,
+  "iou_match": 0.5,
+  "matcher": "greedy_unmatched_gt_masked",
+  "pytorch": {
+    "pooled": {
+      "missing_hole": {
+        "gt": 77,
+        "tp": 74,
+        "fn": 3,
+        "fp": 0,
+        "recall": 0.961,
+        "precision": 1.0
+      },
+      "mouse_bite": {
+        "gt": 76,
+        "tp": 72,
+        "fn": 4,
+        "fp": 1,
+        "recall": 0.9474,
+        "precision": 0.9863
+      },
+      "open_circuit": {
+        "gt": 80,
+        "tp": 74,
+        "fn": 6,
+        "fp": 0,
+        "recall": 0.925,
+        "precision": 1.0
+      },
+      "short": {
+        "gt": 75,
+        "tp": 66,
+        "fn": 9,
+        "fp": 126,
+        "recall": 0.88,
+        "precision": 0.3438
+      },
+      "spur": {
+        "gt": 76,
+        "tp": 72,
+        "fn": 4,
+        "fp": 223,
+        "recall": 0.9474,
+        "precision": 0.2441
+      },
+      "spurious_copper": {
+        "gt": 81,
+        "tp": 81,
+        "fn": 0,
+        "fp": 56,
+        "recall": 1.0,
+        "precision": 0.5912
+      }
+    },
+    "per_board": {
+      "board_10": {
+        "missing_hole": {
+          "gt": 25,
+          "tp": 22,
+          "fn": 3,
+          "fp": 0,
+          "recall": 0.88,
+          "precision": 1.0
+        },
+        "mouse_bite": {
+          "gt": 26,
+          "tp": 22,
+          "fn": 4,
+          "fp": 0,
+          "recall": 0.8462,
+          "precision": 1.0
+        },
+        "open_circuit": {
+          "gt": 30,
+          "tp": 24,
+          "fn": 6,
+          "fp": 0,
+          "recall": 0.8,
+          "precision": 1.0
+        },
+        "short": {
+          "gt": 25,
+          "tp": 17,
+          "fn": 8,
+          "fp": 2,
+          "recall": 0.68,
+          "precision": 0.8947
+        },
+        "spur": {
+          "gt": 25,
+          "tp": 21,
+          "fn": 4,
+          "fp": 223,
+          "recall": 0.84,
+          "precision": 0.0861
+        },
+        "spurious_copper": {
+          "gt": 31,
+          "tp": 31,
+          "fn": 0,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0
+        }
+      },
+      "board_12": {
+        "missing_hole": {
+          "gt": 52,
+          "tp": 52,
+          "fn": 0,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "mouse_bite": {
+          "gt": 50,
+          "tp": 50,
+          "fn": 0,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.9804
+        },
+        "open_circuit": {
+          "gt": 50,
+          "tp": 50,
+          "fn": 0,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "short": {
+          "gt": 50,
+          "tp": 49,
+          "fn": 1,
+          "fp": 124,
+          "recall": 0.98,
+          "precision": 0.2832
+        },
+        "spur": {
+          "gt": 51,
+          "tp": 51,
+          "fn": 0,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "spurious_copper": {
+          "gt": 50,
+          "tp": 50,
+          "fn": 0,
+          "fp": 56,
+          "recall": 1.0,
+          "precision": 0.4717
+        }
+      }
+    }
+  },
+  "onnx": {
+    "pooled": {
+      "missing_hole": {
+        "gt": 77,
+        "tp": 74,
+        "fn": 3,
+        "fp": 0,
+        "recall": 0.961,
+        "precision": 1.0
+      },
+      "mouse_bite": {
+        "gt": 76,
+        "tp": 72,
+        "fn": 4,
+        "fp": 1,
+        "recall": 0.9474,
+        "precision": 0.9863
+      },
+      "open_circuit": {
+        "gt": 80,
+        "tp": 74,
+        "fn": 6,
+        "fp": 0,
+        "recall": 0.925,
+        "precision": 1.0
+      },
+      "short": {
+        "gt": 75,
+        "tp": 64,
+        "fn": 11,
+        "fp": 129,
+        "recall": 0.8533,
+        "precision": 0.3316
+      },
+      "spur": {
+        "gt": 76,
+        "tp": 73,
+        "fn": 3,
+        "fp": 224,
+        "recall": 0.9605,
+        "precision": 0.2458
+      },
+      "spurious_copper": {
+        "gt": 81,
+        "tp": 80,
+        "fn": 1,
+        "fp": 56,
+        "recall": 0.9877,
+        "precision": 0.5882
+      }
+    },
+    "per_board": {
+      "board_10": {
+        "missing_hole": {
+          "gt": 25,
+          "tp": 22,
+          "fn": 3,
+          "fp": 0,
+          "recall": 0.88,
+          "precision": 1.0
+        },
+        "mouse_bite": {
+          "gt": 26,
+          "tp": 22,
+          "fn": 4,
+          "fp": 0,
+          "recall": 0.8462,
+          "precision": 1.0
+        },
+        "open_circuit": {
+          "gt": 30,
+          "tp": 24,
+          "fn": 6,
+          "fp": 0,
+          "recall": 0.8,
+          "precision": 1.0
+        },
+        "short": {
+          "gt": 25,
+          "tp": 15,
+          "fn": 10,
+          "fp": 5,
+          "recall": 0.6,
+          "precision": 0.75
+        },
+        "spur": {
+          "gt": 25,
+          "tp": 22,
+          "fn": 3,
+          "fp": 224,
+          "recall": 0.88,
+          "precision": 0.0894
+        },
+        "spurious_copper": {
+          "gt": 31,
+          "tp": 30,
+          "fn": 1,
+          "fp": 0,
+          "recall": 0.9677,
+          "precision": 1.0
+        }
+      },
+      "board_12": {
+        "missing_hole": {
+          "gt": 52,
+          "tp": 52,
+          "fn": 0,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "mouse_bite": {
+          "gt": 50,
+          "tp": 50,
+          "fn": 0,
+          "fp": 1,
+          "recall": 1.0,
+          "precision": 0.9804
+        },
+        "open_circuit": {
+          "gt": 50,
+          "tp": 50,
+          "fn": 0,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "short": {
+          "gt": 50,
+          "tp": 49,
+          "fn": 1,
+          "fp": 124,
+          "recall": 0.98,
+          "precision": 0.2832
+        },
+        "spur": {
+          "gt": 51,
+          "tp": 51,
+          "fn": 0,
+          "fp": 0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "spurious_copper": {
+          "gt": 50,
+          "tp": 50,
+          "fn": 0,
+          "fp": 56,
+          "recall": 1.0,
+          "precision": 0.4717
+        }
+      }
+    }
+  }
+}
